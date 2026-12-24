@@ -29,6 +29,12 @@ Your app is ready to be deployed!
 
 See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
 
+## GitHub Pages
+
+The app will be published at [https://yasirumadhuwantha.github.io/shopmate-redux/](https://yasirumadhuwantha.github.io/shopmate-redux/) by the GitHub Actions workflow in `.github/workflows/deploy.yml` whenever changes are pushed to `main`.
+
+In the repository settings, open **Pages** and set the publishing source to **GitHub Actions**. The app uses hash based routes so the cart page works when hosted on GitHub Pages.
+
 ### `npm run eject`
 
 **Note: this is a one-way operation. Once you `eject`, you can't go back!**
